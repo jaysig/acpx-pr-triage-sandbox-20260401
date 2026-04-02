@@ -1,0 +1,8 @@
+{
+  "name": "acpx-pr-triage-sandbox-20260401",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
